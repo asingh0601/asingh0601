@@ -14,7 +14,7 @@ There is a REST API with credit metering if you want it inside your own product.
 
 Small, standalone, no peer-dependency sprawl.
 
-| Package | What it is | |
+| Package | What it is | Docs |
 |---|---|---|
 | [`@angx/ngx-circle-chart`](https://www.npmjs.com/package/@angx/ngx-circle-chart) | Auto-scaling circular progress chart, with optional gradient colouring | [docs](https://coderabhi.in/ngx-circle-chart.html) |
 | [`@angx/ngx-easy-captcha`](https://www.npmjs.com/package/@angx/ngx-easy-captcha) | One service for both reCAPTCHA v3 and Cloudflare Turnstile — loads each script on demand and cleans up after itself | [docs](https://coderabhi.in/ngx-easy-captcha.html) |

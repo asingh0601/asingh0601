@@ -23,7 +23,8 @@ Small, standalone, no peer-dependency sprawl.
 | [`@angx/ngx-chart-kit`](https://www.npmjs.com/package/@angx/ngx-chart-kit) | chart.js charts that a screen reader can actually read — every chart renders a table equivalent from the same data | [docs](https://coderabhi.in/ngx-chart-kit.html) |
 | [`@angx/ngx-admin-shell`](https://www.npmjs.com/package/@angx/ngx-admin-shell) | Admin layout shell: nested sidebar from config, breadcrumbs derived from the routes, drawer on a phone | [docs](https://coderabhi.in/ngx-admin-shell.html) |
 
-The last two are new, at `0.1.0`, and their APIs are not proven yet.
+`ngx-chart-kit` reached `1.0.0` this week. `ngx-admin-shell` is still at `0.1.0`, and its API is
+not proven yet.
 
 #### Forge Pilot
 

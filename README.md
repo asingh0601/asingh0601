@@ -20,6 +20,10 @@ Small, standalone, no peer-dependency sprawl.
 | [`@angx/ngx-easy-captcha`](https://www.npmjs.com/package/@angx/ngx-easy-captcha) | One service for both reCAPTCHA v3 and Cloudflare Turnstile — loads each script on demand and cleans up after itself | [docs](https://coderabhi.in/ngx-easy-captcha.html) |
 | [`@angx/ngx-modern-calendar`](https://www.npmjs.com/package/@angx/ngx-modern-calendar) | Themeable, multi-language calendar component | [docs](https://coderabhi.in/ngx-modern-calendar.html) |
 | [`ng-typed-routes`](https://www.npmjs.com/package/ng-typed-routes) | Type-safe routing, generated from your routes file — no string literals | [docs](https://coderabhi.in/ng-typed-routes.html) |
+| [`@angx/ngx-chart-kit`](https://www.npmjs.com/package/@angx/ngx-chart-kit) | chart.js charts that a screen reader can actually read — every chart renders a table equivalent from the same data | [docs](https://coderabhi.in/ngx-chart-kit.html) |
+| [`@angx/ngx-admin-shell`](https://www.npmjs.com/package/@angx/ngx-admin-shell) | Admin layout shell: nested sidebar from config, breadcrumbs derived from the routes, drawer on a phone | [docs](https://coderabhi.in/ngx-admin-shell.html) |
+
+The last two are new, at `0.1.0`, and their APIs are not proven yet.
 
 #### Forge Pilot
 
@@ -36,4 +40,4 @@ things that broke and what they cost.
 
 ---
 
-[coderabhi.in](https://coderabhi.in) · [npm](https://www.npmjs.com/~onlyabhishek) · [Visual Studio Marketplace](https://marketplace.visualstudio.com/publishers/er-abhishek)
+[coderabhi.in](https://coderabhi.in) · [npm](https://www.npmjs.com/~onlyabhishek) · [Visual Studio Marketplace](https://marketplace.visualstudio.com/publishers/er-abhishek) · [X](https://x.com/only_abhishek)
